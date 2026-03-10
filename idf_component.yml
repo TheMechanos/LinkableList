@@ -1,0 +1,7 @@
+version: 1.0.0
+maintainers:
+  - Sebastian Koczur <themechanos@gmail.com>
+description: >-
+  Library helps creating list of all objects of class who inherit LinkableList
+
+repository: "https://github.com/TheMechanos/LinkableList.git"

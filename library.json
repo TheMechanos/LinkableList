@@ -1,0 +1,18 @@
+{
+    "name": "LinkableList",
+    "version": "1.0.0",
+    "description": "Library helps creating list of all objects of class who inherit LinkableList",
+    "keywords": "list, link",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/TheMechanos/LinkableList.git"
+    },
+    "authors": [
+        {
+            "name": "Sebastian Koczur",
+            "email": "themechanos@gmail.com"
+        }
+    ],
+    "frameworks": "arduino, espidf",
+    "platforms": "*"
+}
