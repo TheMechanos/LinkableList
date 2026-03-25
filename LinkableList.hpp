@@ -2,7 +2,6 @@
 
 #include <stdint.h>
 
-namespace SK {
 
 template <typename T> class LinkableList {
 private:
@@ -40,4 +39,3 @@ public:
     T* getNext() const { return next; }
     T* getPrev() const { return prev; }
 };
-}
